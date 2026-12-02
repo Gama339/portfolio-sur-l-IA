@@ -83,10 +83,16 @@
         </div>
 
         <button class="btn btn-primary" type="submit">Envoyer le message</button>
-        <p class="small mt-3 mb-0" id="contact-status" role="status" aria-live="polite">
-          Le message sera envoyé via le service de messagerie du portfolio.
-        </p>
+        <div class="alert mt-3 mb-0" id="contact-status" role="status" aria-live="polite" hidden></div>
       </form>
+
+      <div class="alert alert-success mb-0" id="contact-success" role="status" aria-live="polite" hidden>
+        <h3 class="h5" tabindex="-1">Message envoyé</h3>
+        <p>Votre message a bien été transmis. Merci pour votre prise de contact.</p>
+        <button class="btn btn-outline-success" id="send-another-message" type="button">
+          Envoyer un autre message
+        </button>
+      </div>
     </section>
   </main>
 

@@ -36,7 +36,7 @@ Mettez la Public Key, le Service ID et le Template ID copiés depuis votre compt
 
 Ouvrez `messagerie.html` depuis le site servi localement ou depuis le site publié, remplissez les trois champs et envoyez un message de test. Vérifiez sa réception et le dossier indésirable. En cas d’échec, contrôlez les trois identifiants, les variables du modèle et la configuration du service dans EmailJS.
 
-Le formulaire affiche un état de chargement, un message de succès ou une erreur. Il n’ouvre plus le logiciel de messagerie du visiteur. Si les valeurs d’exemple sont encore présentes, l’envoi reste désactivé et la page indique qu’il faut terminer la configuration.
+Le formulaire affiche clairement l’état de chargement ou l’erreur. Quand EmailJS confirme l’envoi, les champs sont effacés et remplacés par une confirmation visible. Le bouton « Envoyer un autre message » permet de revenir au formulaire. En cas d’échec, le texte saisi reste présent pour pouvoir réessayer. Si les valeurs d’exemple sont encore présentes, l’envoi reste désactivé et la page indique qu’il faut terminer la configuration.
 
 ## Fichiers concernés
 
