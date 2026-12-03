@@ -44,7 +44,7 @@ contactForm.addEventListener("submit", async (event) => {
 
   if (!emailJsConfigIsSet || !window.emailjs) {
     showStatus(
-      "L’envoi est indisponible. Vérifiez la configuration décrite dans GUIDE-MESSAGERIE.md.",
+      "L’envoi est indisponible. ",
       "danger"
     );
     return;
