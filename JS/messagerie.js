@@ -3,9 +3,9 @@
  * Le fichier GUIDE-MESSAGERIE.md explique où les trouver.
  */
 const EMAILJS_CONFIG = {
-  publicKey: "VOTRE_PUBLIC_KEY",
-  serviceId: "VOTRE_SERVICE_ID",
-  templateId: "VOTRE_TEMPLATE_ID"
+  publicKey: "L9Yv1NY4tMMPENJBB",
+  serviceId: "service_z4mj7ud",
+  templateId: "template_ylkrqjo"
 };
 
 const contactForm = document.getElementById("contact-form");
