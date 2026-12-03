@@ -502,6 +502,38 @@ h3 {
 }
 
 /* =========================================
+   THÈME 5 : LM STUDIO
+   Couleurs indigo et lavande
+   ========================================= */
+
+.ai-lm-studio {
+    background-color: #f5f4ff;
+    border-color: #d7d2f3;
+    box-shadow: 0 4px 12px rgba(82, 72, 150, 0.28);
+}
+
+.ai-lm-studio .card-title,
+.ai-lm-studio h4 {
+    color: #51458f;
+}
+
+.ai-lm-studio:hover {
+    border-color: #9c91d4;
+    box-shadow: 0 8px 24px rgba(82, 72, 150, 0.42);
+}
+
+.ai-lm-studio .ai-button {
+    background-color: #51458f;
+    border-color: #51458f;
+    color: #ffffff;
+}
+
+.ai-lm-studio .ai-button:hover {
+    background-color: #3e3474;
+    border-color: #3e3474;
+}
+
+/* =========================================
    BOUTONS D'ACCÈS
    ========================================= */
 
