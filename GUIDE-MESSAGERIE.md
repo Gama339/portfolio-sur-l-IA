@@ -4,13 +4,13 @@ Le formulaire de `messagerie.html` utilise EmailJS pour envoyer les messages dep
 
 ## 1. Créer un service de messagerie
 
-Dans votre tableau de bord EmailJS, ajoutez un service de messagerie et connectez l’adresse qui doit recevoir les messages. Vérifiez le service auprès du fournisseur, puis copiez son identifiant **Service ID**. service_z4mj7ud
+Dans votre tableau de bord EmailJS, ajoutez un service de messagerie et connectez l’adresse qui doit recevoir les messages. Vérifiez le service auprès du fournisseur, puis copiez son identifiant **Service ID**. 
 
 ## 2. Créer le modèle de courriel
 
 Créez un modèle de courriel dans EmailJS. Configurez-le ainsi :
 
-- **To Email** : `antonio2.0carre@gmail.com`
+- **To Email** : `ton.mail@gmail.com`
 - **From Name** : `{{from_name}}`
 - **Reply To** : `{{reply_to}}`
 - **Subject** : `Message depuis le portfolio — {{from_name}}`
@@ -24,9 +24,9 @@ Dans EmailJS, trouvez la **Public Key** de votre compte, généralement dans les
 
 ```js
 const EMAILJS_CONFIG = {
-  publicKey: "L9Yv1NY4tMMPENJBB",
-  serviceId: "service_z4mj7ud",
-  templateId: "template_ylkrqjo"
+  publicKey: "TA_CLEF",
+  serviceId: "INFORMATION_A_MODIFIER",
+  templateId: "INFORMATION_A_MODIFIER"
 };
 ```
 
