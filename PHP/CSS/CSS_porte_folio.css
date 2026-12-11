@@ -1,0 +1,882 @@
+/* =========================================
+   STYLE GÉNÉRAL
+   ========================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Le corps occupe au moins toute la hauteur de la fenêtre. */
+body {
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    font-family: Arial, Helvetica, sans-serif;
+    color: #202123;
+    background-color: #293133;
+    line-height: 1.6;
+}
+
+main {
+    flex: 1;
+}
+
+
+/* =========================================
+   TITRE PRINCIPAL
+   ========================================= */
+
+#titreprinsipale {
+    font-size: 40px;
+    text-align: center;
+    font-weight: 600;
+    color: #cad3e3;
+}
+
+
+/* =========================================
+    EN-TÊTE ET NAVIGATION
+   ========================================= */
+
+/* Aligne le titre et la navigation ; les éléments passent à la ligne si nécessaire. */
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.site-header nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+
+/* =========================================
+   INTRODUCTION
+   ========================================= */
+
+/* Même panneau bleu nuit pour l’introduction, le sommaire et la séparation. */
+.introduction,
+.table-matiere,
+.dif_type_ia {
+    position: relative;
+    padding: clamp(1.25rem, 3vw, 2rem);
+    color: #e8edf8;
+    background: linear-gradient(135deg, rgba(25, 38, 70, 0.96), rgba(33, 28, 67, 0.92));
+    border: 1px solid rgba(125, 157, 255, 0.55);
+    border-radius: 16px;
+    box-shadow: 0 10px 28px rgba(5, 14, 38, 0.28);
+}
+
+.introduction::before,
+.introduction::after,
+.table-matiere::before,
+.table-matiere::after,
+.dif_type_ia::before,
+.dif_type_ia::after {
+    position: absolute;
+    top: 50%;
+    width: clamp(20px, 3vw, 56px);
+    height: 2px;
+    content: "";
+    pointer-events: none;
+}
+
+.introduction::before,
+.table-matiere::before,
+.dif_type_ia::before {
+    left: 0;
+    background: linear-gradient(90deg, transparent, #7d9dff);
+    transform: translate(-100%, -50%);
+}
+
+.introduction::after,
+.table-matiere::after,
+.dif_type_ia::after {
+    right: 0;
+    background: linear-gradient(90deg, #7d9dff, transparent);
+    transform: translate(100%, -50%);
+}
+
+/* Limite la largeur du texte et met en évidence la présentation du sujet. */
+.introduction {
+    width: min(100%, 900px);
+    margin: 0 auto 2rem;
+    text-align: left;
+}
+
+.introduction h2 {
+    margin: 0 0 1rem;
+    color: #ffffff;
+    font-size: clamp(1.45rem, 3vw, 1.9rem);
+    font-weight: 650;
+    line-height: 1.25;
+}
+
+.introduction p {
+    max-width: 72ch;
+    margin: 0;
+    color: #d4dced;
+    font-size: 1.05rem;
+    line-height: 1.75;
+}
+
+/* =========================================
+   TABLE DES MATIÈRES
+   ========================================= */
+
+/* Encadre le sommaire et garde la même largeur maximale que l’introduction. */
+.table-matiere {
+    width: min(100%, 900px);
+    margin: 0 auto 2rem;
+    text-align: left;
+}
+
+.table-matiere h2 {
+    margin: 0 0 1rem;
+    color: #ffffff;
+    font-size: 1.45rem;
+}
+
+/* Dispose les entrées du sommaire en deux colonnes sur grand écran. */
+.table-matiere ol {
+    display: grid;
+    /* Deux colonnes égales ; minmax évite que leur contenu déborde. */
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem 1.5rem;
+    margin: 0;
+    padding-left: 1.5rem;
+    line-height: 1.5;
+}
+
+.table-matiere li {
+    padding: 0.2rem 0;
+    color: #d4dced;
+}
+
+.table-matiere a {
+    color: #c9d6ff;
+    font-weight: 550;
+    text-decoration: none;
+    text-underline-offset: 0.2em;
+}
+
+/* Signale les liens actifs au survol de la souris ou au clavier. */
+.table-matiere a:hover,
+.table-matiere a:focus-visible {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.table-matiere a:focus-visible {
+    outline: 2px solid #aabaff;
+    outline-offset: 3px;
+    border-radius: 2px;
+}
+/* =========================================
+   NAVIGATION PAR ANCRES
+   ========================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Laisse un espace au-dessus des titres atteints par un lien d’ancre. */
+h2,
+h3 {
+    scroll-margin-top: 80px;
+}
+/* =========================================
+    Accueil TITRE PRINCIPALE
+   ========================================= */
+#AcT {
+    color: #cad3e3;
+}
+
+/* =========================================
+    DIFFÉRENTS TYPES D'IA
+   ========================================= */
+
+/* Présente les catégories d’IA avec le même panneau et les mêmes dimensions. */
+.dif_type_ia {
+    width: min(100%, 900px);
+    margin: 0 auto 2rem;
+    text-align: left;
+    hyphens: auto;
+}
+
+.dif_type_ia h3 {
+    margin: 0 0 1rem;
+    color: #ffffff;
+    font-size: clamp(1.45rem, 3vw, 1.9rem);
+    font-weight: 650;
+    line-height: 1.25;
+}
+
+.dif_type_ia p {
+    max-width: 72ch;
+    margin: 0 0 1rem;
+    color: #d4dced;
+    hyphens: auto;
+    text-align: justify;
+}
+
+/* Garde la référence de la source juste sous le texte principal. */
+.dif_type_ia .source {
+    margin-top: -0.75rem;
+    margin-bottom: 0;
+    font-size: 0.9rem;
+    text-align: left;
+}
+
+.dif_type_ia .source a {
+    color: #c9d6ff;
+}
+
+/* =========================================
+    JUSTIFICATION DU TEXTE
+   ========================================= */
+
+.text-justify {
+    text-align: justify;
+    hyphens: auto;
+}
+
+
+/* =========================================
+   LISIBILITÉ DES CARTES
+   ========================================= */
+
+.card-text {
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   STYLE COMMUN AUX CARTES DES IA
+   ========================================= */
+
+/* Règles communes aux cartes Gemini, ChatGPT, Claude et Ollama. */
+.ai-card {
+    width: 58vw;
+    max-width: 100%;
+    height: auto;
+    min-height: 58vh;
+    margin-right: auto;
+    margin-left: auto;
+    padding: 20px;
+    border: 1px solid #dee2e6;
+    border-radius: 18px;
+    text-align: justify;
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+/* Limiter les marges intérieures Bootstrap */
+
+.ai-card .card-body {
+    padding: 16px;
+}
+
+
+/* Titres des cartes */
+
+.ai-card .card-title {
+    margin-bottom: 12px;
+    font-size: 28px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.ai-card .card-subtitle {
+    font-size: 16px;
+    font-weight: 400;
+    text-align: center;
+    color: #565869;
+}
+
+.ai-card h4 {
+    margin-top: 25px;
+    margin-bottom: 12px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+
+/* Conteneur des images */
+
+/* Centre chaque logo dans une zone de hauteur régulière. */
+.ai-image-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 150px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+
+/* Images et logos */
+
+/* Limite les dimensions sans déformer les proportions du logo. */
+.ai-logo {
+    display: block;
+    width: auto;
+    max-width: 220px;
+    max-height: 150px;
+    object-fit: contain;
+}
+
+
+/* =========================================
+   THÈME 1 : GEMINI
+   Couleurs bleu et violet
+   ========================================= */
+
+.ai-gemini {
+    background-color: #f3f6ff;
+    border-color: #c9d7ff;
+    box-shadow:
+        0 4px 12px rgba(66, 134, 244, 0.61);
+}
+
+.ai-gemini .card-title {
+    color: #315fbd;
+}
+
+.ai-gemini h4 {
+    color: #6554a4;
+}
+
+.ai-gemini:hover {
+    border-color: #8ca9ff;
+    box-shadow:
+        0 8px 24px rgba(66, 134, 244, 0.882);
+}
+
+
+/* Bouton Gemini */
+
+.ai-gemini /* Donne aux liens d’accès une apparence de bouton arrondi. */
+.ai-button {
+    background-color: #4285f4;
+    border-color: #4285f4;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.ai-gemini .ai-button:hover {
+    background-color: #315fbd;
+    border-color: #315fbd;
+    cursor: pointer;
+
+}
+
+
+/* =========================================
+   THÈME 2 : CHATGPT / OPENAI
+   Couleurs neutres et vertes
+   ========================================= */
+
+.ai-chatgpt {
+    background-color: #f7f7f8;
+    border-color: #d8d8dd;
+    box-shadow:
+        0 4px 12px rgba(0, 0, 0, 0.333);
+}
+
+.ai-chatgpt .card-title {
+    color: #202123;
+}
+
+.ai-chatgpt h4 {
+    color: #d9a337;
+}
+
+.ai-chatgpt:hover {
+    border-color: #d7bb06;
+    box-shadow:
+        0 8px 24px #d7bb06;
+}
+
+
+/* Bouton ChatGPT */
+
+.ai-chatgpt .ai-button {
+    background-color: #d9a337;
+    border-color: #d7bb06;
+    color: #ffffff;
+    cursor: pointer;
+
+}
+
+.ai-chatgpt .ai-button:hover {
+    background-color: #d9a337;
+    border-color: #d7bb06;
+    cursor: pointer;
+
+}
+
+
+/* =========================================
+   THÈME 3 : CLAUDE
+   Couleurs crème et orange
+   ========================================= */
+
+.ai-claude {
+    background-color: #faf5ed;
+    border-color: #e8d4bd;
+    box-shadow:
+        0 4px 12px rgba(150, 90, 45, 0.404);
+}
+
+.ai-claude .card-title {
+    color: #b95632;
+}
+
+.ai-claude h4 {
+    color: #a94e30;
+}
+
+.ai-claude:hover {
+    border-color: #c9825e;
+    box-shadow:
+        0 8px 24px rgba(193, 96, 60, 0.718);
+}
+
+
+/* Bouton Claude */
+
+.ai-claude .ai-button {
+    background-color: #c15f3c;
+    border-color: #c15f3c;
+    color: #ffffff;
+    cursor: pointer;
+
+}
+
+.ai-claude .ai-button:hover {
+    background-color: #a94e30;
+    border-color: #a94e30;
+    cursor: pointer;
+}
+
+/* =========================================
+   THÈME 4 : Ollama
+   Couleurs bleu et violet
+   ========================================= */
+
+.ai-Ollama {
+    background-color: #f3f6ff;
+    border-color: #c9d7ff;
+    box-shadow:
+        0 4px 12px rgba(0, 0, 0, 0.61);
+}
+
+.ai-Ollama .card-title {
+    color: #000000;
+}
+
+.ai-Ollama h4 {
+    color: #000000;
+}
+
+.ai-Ollama:hover {
+    border-color: #1f1f1f;
+    box-shadow:
+        0 8px 24px rgba(107, 107, 107, 0.882);
+}
+
+
+/* Bouton Ollama */
+
+.ai-Ollama .ai-button {
+    background-color: #000000;
+    border-color: #383838;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.ai-Ollama .ai-button:hover {
+    background-color: #272727;
+    border-color: #606060;
+    cursor: pointer;
+
+}
+
+/* =========================================
+   THÈME 5 : LM STUDIO
+   Couleurs indigo et lavande
+   ========================================= */
+
+.ai-lm-studio {
+    background-color: #f5f4ff;
+    border-color: #d7d2f3;
+    box-shadow: 0 4px 12px rgba(82, 72, 150, 0.28);
+}
+
+.ai-lm-studio .card-title,
+.ai-lm-studio h4 {
+    color: #51458f;
+}
+
+.ai-lm-studio:hover {
+    border-color: #9c91d4;
+    box-shadow: 0 8px 24px rgba(82, 72, 150, 0.42);
+}
+
+.ai-lm-studio .ai-button {
+    background-color: #51458f;
+    border-color: #51458f;
+    color: #ffffff;
+}
+
+.ai-lm-studio .ai-button:hover {
+    background-color: #3e3474;
+    border-color: #3e3474;
+}
+
+/* Sépare les assistants en ligne des outils d'exécution locale. */
+.local-transition {
+    display: grid;
+    grid-template-columns: minmax(24px, 1fr) minmax(0, 620px) minmax(24px, 1fr);
+    align-items: center;
+    gap: clamp(0.75rem, 2vw, 1.5rem);
+    width: min(100%, 1000px);
+    margin: clamp(2.5rem, 6vw, 4.5rem) auto;
+}
+
+.local-transition__line {
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #7d9dff);
+}
+
+.local-transition__line:last-child {
+    background: linear-gradient(90deg, #7d9dff, transparent);
+}
+
+.local-transition__content {
+    padding: 1.25rem clamp(1rem, 3vw, 2rem);
+    color: #e8edf8;
+    background: linear-gradient(135deg, rgba(25, 38, 70, 0.96), rgba(33, 28, 67, 0.92));
+    border: 1px solid rgba(125, 157, 255, 0.55);
+    border-radius: 16px;
+    box-shadow: 0 10px 28px rgba(5, 14, 38, 0.2);
+}
+
+.local-transition__eyebrow {
+    margin: 0 0 0.35rem;
+    color: #aabaff;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.local-transition__content h2 {
+    margin: 0 0 0.5rem;
+    color: #fff;
+    font-size: clamp(1.2rem, 2.5vw, 1.6rem);
+}
+
+.local-transition__content p:last-child {
+    margin: 0;
+    color: #d4dced;
+    line-height: 1.6;
+}
+
+/* =========================================
+   BOUTONS D'ACCÈS
+   ========================================= */
+
+.ai-button {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 11px 24px;
+    border: 1px solid transparent;
+    border-radius: 30px;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    transition:
+        background-color 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
+    cursor: pointer;
+
+}
+
+.ai-button:hover {
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   PIED DE PAGE
+   ========================================= */
+
+/* Le retrait automatique pousse le pied de page vers le bas. */
+.site-footer {
+    margin-top: auto;
+    background-color: #0d6efd;
+    color: #ffffff;
+}
+
+.site-footer img {
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.site-footer img:hover {
+    transform: scale(1.08);
+}
+
+
+/* =========================================
+   RESPONSIVE : TABLETTES
+   ========================================= */
+
+/* Ajustements pour les tablettes et les fenêtres moyennes. */
+@media (max-width: 992px) {
+    .ai-card {
+        width: 80%;
+    }
+
+    .introduction h2 {
+        font-size: 26px;
+    }
+}
+
+
+/* =========================================
+   RESPONSIVE : SMARTPHONES
+   ========================================= */
+
+/* Ajustements pour rendre les blocs lisibles sur téléphone. */
+@media (max-width: 600px) {
+
+    .introduction::before,
+    .introduction::after,
+    .table-matiere::before,
+    .table-matiere::after,
+    .dif_type_ia::before,
+    .dif_type_ia::after {
+        display: none;
+    }
+
+    .local-transition {
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+        width: min(100%, 900px);
+    }
+
+    .local-transition__line {
+        width: 4rem;
+        margin: 0 auto;
+    }
+
+    #titreprinsipale {
+        font-size: 30px;
+    }
+
+    .site-header {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .site-header nav {
+        justify-content: center;
+    }
+
+    .table-matiere ol {
+        /* Sur téléphone, chaque entrée occupe sa propre ligne. */
+        grid-template-columns: 1fr;
+    }
+
+    .introduction p {
+        font-size: 1rem;
+    }
+
+    .ai-card {
+        width: 100%;
+        min-height: 0;
+        padding: 12px;
+        border-radius: 14px;
+    }
+
+    .ai-card .card-body {
+        padding: 10px;
+    }
+
+    .ai-card .card-title {
+        font-size: 24px;
+    }
+
+    .ai-card .card-subtitle {
+        font-size: 15px;
+    }
+
+    .ai-card h4 {
+        font-size: 18px;
+    }
+
+    .ai-logo {
+        max-width: 180px;
+        max-height: 120px;
+    }
+
+    .ai-button {
+        display: inline-block;
+        max-width: 100%;
+        cursor: pointer;
+
+    }
+
+}
+
+/* =========================================
+   PRÉVISUALISATION DES PAGES HTML
+   ========================================= */
+
+/* Cadre autour de la page affichée dans la prévisualisation. */
+.preview-container {
+    margin-top: 30px;
+    padding: 15px;
+
+    background-color: rgba(255, 255, 255, 0.75);
+
+    border: 1px solid #dee2e6;
+    border-radius: 14px;
+
+    overflow: hidden;
+}
+
+.preview-title {
+    margin: 0 0 15px;
+
+    font-size: 18px;
+    font-weight: 600;
+
+    text-align: center;
+}
+
+/* Fenêtre intégrée */
+
+/* Taille et apparence de la fenêtre intégrée qui montre une autre page. */
+.ai-preview {
+    display: block;
+
+    width: 100%;
+    height: 420px;
+
+    border: 1px solid #dee2e6;
+    border-radius: 10px;
+
+    background-color: #ffffff;
+}
+
+/* Bordure adaptée à chaque IA */
+
+.ai-gemini .preview-container {
+    border-color: #c9d7ff;
+}
+
+.ai-chatgpt .preview-container {
+    border-color: #b8dfd2;
+}
+
+.ai-claude .preview-container {
+    border-color: #e8d4bd;
+}
+
+/* Bouton d'accès à la page complète */
+
+.ai-card .ai-button {
+    display: inline-block;
+
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/* Adaptation aux smartphones */
+
+@media (max-width: 600px) {
+
+    .preview-container {
+        padding: 8px;
+    }
+
+    .ai-preview {
+        height: 350px;
+    }
+
+    .preview-title {
+        font-size: 16px;
+    }
+}
+
+/*==========================================
+    image IA2
+===========================================*/
+/* Conteneur principal */
+/* Sert de repère de position pour placer le halo autour de l’image. */
+.image-glow {
+    position: relative;
+    display: inline-block;
+    /* Isole les niveaux d’affichage du halo de ceux des autres éléments. */
+    isolation: isolate;
+    line-height: 0;
+}
+
+/* Image originale */
+.image-glow .glow-target {
+    display: block;
+    width: 100%;
+    height: auto;
+    position: relative;
+    z-index: 1;
+}
+
+/* Canvas générant le halo lumineux */
+/* Place le halo derrière l’image et ignore les clics de la souris. */
+.image-glow .glow-canvas {
+    position: absolute;
+
+    /* Débordement autour de l'image */
+    inset: -35px;
+
+    width: calc(100% + 70px);
+    height: calc(100% + 70px);
+
+    z-index: 0;
+    pointer-events: none;
+
+    /* Apparition progressive */
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+/* Activation au survol */
+.image-glow:hover .glow-canvas {
+    opacity: 1;
+}
+
+/* Accessibilité : respect des animations réduites */
+/* Respecte le réglage système de réduction des animations. */
+@media (prefers-reduced-motion: reduce) {
+    .image-glow .glow-canvas {
+        transition: none;
+    }
+}
+
+/*cursor: pointer;*/
+
