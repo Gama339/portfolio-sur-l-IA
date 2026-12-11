@@ -10,16 +10,12 @@
 </head>
 
 <body>
-    <header>
-        <div class="logo">LM Studio</div>
-        <nav aria-label="Navigation principale">
-            <a href="#presentation">Présentation</a>
-            <a href="#fonctionnalites">Fonctionnalités</a>
-            <a href="#apropos">À propos</a>
-            <a href="index.php">Accueil</a>
-            <a href="velle_technologique.php">Veille technologique</a>
-        </nav>
-    </header>
+<?php
+$aiPageName = 'LM Studio';
+$aiFooterText = 'Page de présentation de LM Studio.';
+$aiNavigationLabel = 'Navigation principale';
+require __DIR__ . '/includes/ai-header.php';
+?>
 
     <main>
         <section class="hero" id="presentation">
@@ -80,9 +76,9 @@
         </section>
     </main>
 
-    <footer>
-        <p>Page de présentation de LM Studio.</p>
-    </footer>
+<?php
+require __DIR__ . '/includes/ai-footer.php';
+?>
 </body>
 
 </html>

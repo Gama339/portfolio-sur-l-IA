@@ -16,22 +16,11 @@
 <body>
 
     <!-- Barre de navigation -->
-    <header>
-
-        <div class="logo">
-            Claude
-        </div>
-
-        <nav>
-            <a href="#presentation">Présentation</a>
-            <a href="#fonctionnalites">Fonctionnalités</a>
-            <a href="#apropos">À propos</a>
-            <a href="index.php">Accueil</a>
-            <a href="velle_technologique.php">Veille technologique</a>
-
-        </nav>
-
-    </header>
+<?php
+$aiPageName = 'Claude';
+$aiFooterText = 'Page informative consacrée à Claude et Anthropic.';
+require __DIR__ . '/includes/ai-header.php';
+?>
 
     <main>
 
@@ -113,13 +102,9 @@
     </main>
 
     <!-- Pied de page -->
-    <footer>
-
-        <p>
-            Page informative consacrée à Claude et Anthropic.
-        </p>
-
-    </footer>
+<?php
+require __DIR__ . '/includes/ai-footer.php';
+?>
     <!-- Bibliothèque de coloration syntaxique -->
     <script src="bibliotheques/highlight/highlight.min.js"></script>
 

@@ -14,17 +14,11 @@
 
 <body>
 
-    <header>
-        <div class="logo">Gemini</div>
-
-        <nav>
-            <a href="#presentation">Présentation</a>
-            <a href="#fonctionnalites">Fonctionnalités</a>
-            <a href="#apropos">À propos</a>
-            <a href="index.php">Accueil</a>
-            <a href="velle_technologique.php">Veille technologique</a>
-        </nav>
-    </header>
+<?php
+$aiPageName = 'Gemini';
+$aiFooterText = 'Page de présentation de Google Gemini.';
+require __DIR__ . '/includes/ai-header.php';
+?>
 
     <main>
 
@@ -85,9 +79,9 @@
 
     </main>
 
-    <footer>
-        <p>Page de présentation de Google Gemini.</p>
-    </footer>
+<?php
+require __DIR__ . '/includes/ai-footer.php';
+?>
     <!-- Bibliothèque de coloration syntaxique -->
     <script src="bibliotheques/highlight/highlight.min.js"></script>
 

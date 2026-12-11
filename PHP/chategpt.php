@@ -16,22 +16,11 @@
 <body>
 
     <!-- Barre de navigation -->
-    <header>
-
-        <div class="logo">
-            OpenAI
-        </div>
-
-        <nav>
-            <a href="#presentation">Présentation</a>
-            <a href="#fonctionnalites">Fonctionnalités</a>
-            <a href="#apropos">À propos</a>
-            <a href="index.php">Accueil</a>
-            <a href="velle_technologique.php">Veille technologique</a>
-
-        </nav>
-
-    </header>
+<?php
+$aiPageName = 'OpenAI';
+$aiFooterText = 'Page informative consacrée à OpenAI et ChatGPT.';
+require __DIR__ . '/includes/ai-header.php';
+?>
 
     <!-- Présentation principale -->
     <main>
@@ -120,13 +109,9 @@
     </main>
 
     <!-- Pied de page -->
-    <footer>
-
-        <p>
-            Page informative consacrée à OpenAI et ChatGPT.
-        </p>
-
-    </footer>
+<?php
+require __DIR__ . '/includes/ai-footer.php';
+?>
     <!-- Bibliothèque de coloration syntaxique -->
     <script src="bibliotheques/highlight/highlight.min.js"></script>
 
